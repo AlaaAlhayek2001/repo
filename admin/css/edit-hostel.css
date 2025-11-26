@@ -1,0 +1,119 @@
+/* Page Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f0f2f5);
+    margin: 0;
+    padding: 0;
+}
+
+/* Page Heading */
+h2 {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: #333;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* Form Container */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px 40px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* Input Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Text and Number Inputs */
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Input Focus Effect */
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #0056b3;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Back Link Styling */
+a.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+a.back-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+    transform: translateX(-2px);
+}
+
+/* Responsive for small screens */
+@media (max-width: 600px) {
+    form {
+        padding: 20px;
+    }
+    h2 {
+        font-size: 24px;
+    }
+}
+a.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+a.back-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+    transform: translateX(-2px);
+}
+

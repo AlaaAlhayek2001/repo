@@ -1,0 +1,1379 @@
+@import url(http://fonts.googleapis.com/css?family=Lato:300,400,700,900,100italic,300italic,400italic);
+@import url(https://fonts.googleapis.com/css?family=Oswald:700,400,300);
+/****************************
+*   FOR RESPONSIVENESS      *
+****************************/
+::selection {
+  background: #4f5362;
+  /* WebKit/Blink Browsers */
+  color: #fff;
+}
+::-moz-selection {
+  background: #4f5362;
+  /* Gecko Browsers */
+  color: #fff;
+}
+html {
+  font-size: 14px;
+}
+@media only screen and (min-width: 480px) {
+  html {
+    font-size: 17px;
+  }
+}
+@media only screen and (min-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+}
+@media only screen and (min-width: 1024px) {
+  p {
+    font-size: 1em;
+    margin-bottom: 1.8em;
+  }
+}
+/****************************
+*      BODY DEFAULTS        *
+****************************/
+body {
+  font-size: 1em;
+}
+a {
+  color: #37a6c4;
+}
+a:hover {
+  text-decoration: none;
+  color: #5db9d1;
+}
+/****************************
+*      Buttons        *
+****************************/
+.btn {
+  font-family: 'Oswald', sans-serif;
+}
+.btn i {
+  position: relative;
+  top: -2px;
+}
+.btn.text-left {
+  text-align: left;
+}
+.btn-brand {
+  background: #37a6c4;
+  color: #fff;
+}
+.btn-brand:hover {
+  color: #fff;
+  background: #2c849c;
+}
+.btn-dark {
+  background: #272727;
+  color: #fff;
+}
+.btn-dark:hover {
+  color: #fff;
+  background: #2c849c;
+}
+.btn-red {
+  background: #4f5362;
+  color: #fff;
+}
+.btn-red:hover {
+  color: #fff;
+  background: #383b46;
+}
+.btn-alt {
+  background: #f0f0f0;
+  color: #222;
+}
+.btn-alt:hover {
+  color: #fff;
+  background: #2c849c;
+}
+/****************************
+*      Background Colors        *
+****************************/
+.bk-primary {
+  background: #325d88;
+}
+.bk-success {
+  background: #93c54b;
+}
+.bk-warning {
+  background: #f47c3c;
+}
+.bk-danger {
+  background: #d9534f;
+}
+.bk-info {
+  background: #29abe0;
+}
+.bk-white,
+.bk-light {
+  background: #fff;
+}
+.bk-brand {
+  background: #37a6c4;
+}
+.bk-dark {
+  background: #222;
+}
+.bk-blue {
+  background: #0010ce;
+}
+.bk-alt {
+  background: #f7f7f7;
+}
+.bk-ghost {
+  background: transparent;
+}
+.bk-img {
+  position: relative;
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url(../../img/login-bg.jpg);
+}
+.bk-fixed {
+  background-attachment: fixed;
+}
+.hr-green {
+  height: 2px;
+  background: #37a6c4;
+}
+.hr-grey {
+  height: 2px;
+  background: #f0f0f0;
+}
+.hr-dashed {
+  background-color: transparent;
+  border-top: 1px dotted #edf0f5;
+  color: transparent;
+  height: 1px;
+  margin: 20px 0;
+}
+.panel {
+  overflow: hidden;
+}
+/****************************
+*      Border        *
+****************************/
+.brdr {
+  border: 1px solid #f0f0f0;
+}
+/****************************
+*      Text size color        *
+****************************/
+.font-one {
+  font-family: 'Oswald', sans-serif;
+}
+.text-bold {
+  font-weight: bold;
+}
+.text-normal {
+  font-weight: normal;
+}
+.text-thin {
+  font-weight: 100;
+}
+.text-lowercase {
+  text-transform: none;
+}
+.text-sm {
+  font-size: 13px;
+}
+.text-lg {
+  font-size: 18px;
+}
+.text-xl {
+  font-size: 1.6em;
+}
+.text-2x {
+  font-size: 2em;
+}
+.text-3x {
+  font-size: 2.4em;
+}
+.text-4x {
+  font-size: 3em;
+}
+.text-white,
+.text-light {
+  color: #fff !important;
+}
+.link-white a {
+  color: #fff;
+}
+.text-grey {
+  color: #ccc;
+}
+.text-dgrey {
+  color: #818181;
+}
+.text-brand {
+  color: #37a6c4;
+}
+.text-yellow {
+  color: #ffff00;
+}
+.title .line {
+  display: inline-block;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #222;
+}
+/****************************
+*       Margins         *
+****************************/
+.mt {
+  margin-top: 18px;
+}
+.mt-0x {
+  margin-top: 0 !important;
+}
+.mt-2x {
+  margin-top: 36px;
+}
+.mt-3x {
+  margin-top: 54px;
+}
+.mt-4x {
+  margin-top: 90px;
+}
+.mt-5x {
+  margin-top: 144px;
+}
+.mb {
+  margin-bottom: 18px;
+}
+.mb-0x {
+  margin-bottom: 0 !important;
+}
+.mb-2x {
+  margin-bottom: 36px;
+}
+.mb-3x {
+  margin-bottom: 54px;
+}
+.mb-4x {
+  margin-bottom: 90px;
+}
+.mb-5x {
+  margin-bottom: 144px;
+}
+.pt {
+  padding-top: 18px;
+}
+.pt-2x {
+  padding-top: 36px;
+}
+.pt-3x {
+  padding-top: 54px;
+}
+.pt-4x {
+  padding-top: 90px;
+}
+.pt-5x {
+  padding-top: 144px;
+}
+.pb {
+  padding-bottom: 18px;
+}
+.pb-2x {
+  padding-bottom: 36px;
+}
+.pb-3x {
+  padding-bottom: 54px;
+}
+.pb-4x {
+  padding-bottom: 90px;
+}
+.pb-5x {
+  padding-bottom: 144px;
+}
+/* Content boxes */
+.content-box {
+  padding: 15px;
+}
+.block-anchor {
+  display: block;
+}
+/****************************
+*       Content Typography         *
+****************************/
+.content-format {
+  line-height: 1.6em;
+  font-weight: 400;
+  letter-spacing: .01em;
+  font-style: normal;
+  word-wrap: break-word;
+}
+.content-format .h1,
+.content-format .h2,
+.content-format .h3,
+.content-format .h4,
+.content-format .h5,
+.content-format .h6,
+.content-format h1,
+.content-format h2,
+.content-format h3,
+.content-format h4,
+.content-format h5,
+.content-format h6 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-weight: bold;
+  font-style: normal;
+  color: rgba(0, 0, 0, 0.8);
+  margin-top: 40px;
+}
+.content-format .h1 a,
+.content-format .h2 a,
+.content-format .h3 a,
+.content-format .h4 a,
+.content-format .h5 a,
+.content-format .h6 a,
+.content-format h1 a,
+.content-format h2 a,
+.content-format h3 a,
+.content-format h4 a,
+.content-format h5 a,
+.content-format h6 a {
+  font-size: inherit;
+}
+.content-format .h2,
+.content-format h2 {
+  font-size: 3em;
+  line-height: 1;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 4px solid #f0f0f0;
+}
+.content-format .h3,
+.content-format h3 {
+  font-size: 2em;
+  line-height: 1.2;
+  margin-bottom: 4px;
+  margin: 1em 0 0.5em;
+}
+.content-format .h4,
+.content-format h4 {
+  font-size: 1.7em;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+.content-format .h5,
+.content-format h5 {
+  font-size: 1.5em;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+.content-format .h6,
+.content-format h6 {
+  font-size: 1.3em;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+.content-format strong {
+  font-weight: bold;
+}
+.content-format ul:not(.social-awesome) {
+  list-style: disc outside;
+  margin: 1.714285714rem 0 1.714285714rem;
+  line-height: 1.714285714;
+}
+.content-format ul:not(.social-awesome) li {
+  margin: 0 0 0 36px;
+  margin: 0 1rem 0 2.571428571rem;
+}
+.content-format ul:not(.social-awesome).list-unstyled {
+  list-style: none;
+}
+.content-format ul:not(.social-awesome).list-unstyled li {
+  margin: 0 0 0 24px;
+}
+.content-format em {
+  font-style: italic;
+}
+.content-format p {
+  margin-bottom: 1.8em;
+}
+.content-format figure {
+  margin-bottom: 42px;
+}
+.content-format figure .caption {
+  color: #999;
+  font-size: 14px;
+}
+.content-format img {
+  border: 0;
+  height: auto;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.content-format .fa {
+  color: #37a6c4;
+  margin-right: 10px;
+}
+.content-format blockquote {
+  border-left: 4px solid #c3c3c3;
+  border-left: 4px solid rgba(51, 51, 51, 0.17);
+  color: #707070;
+  color: rgba(51, 51, 51, 0.7);
+  font-size: 1.2em;
+  font-style: italic;
+  line-height: 1.6667;
+  margin-bottom: 1em;
+  padding-left: 0.7778em;
+}
+.content-format blockquote.double-quote {
+  border-left: none;
+  padding-left: 1em;
+}
+.content-format pre {
+  background: #fff;
+  border: 1px solid #ededed;
+  color: #666;
+  font-family: Consolas, Monaco, Lucida Console, monospace;
+  font-size: .9em;
+  line-height: 1.714285714;
+  margin: 24px 0;
+  margin: 1.714285714rem 0;
+  overflow: auto;
+}
+.content-format ol {
+  margin: 24px 0 24px;
+  margin: 1.714285714rem 0 1.714285714rem;
+  line-height: 1.714285714;
+  list-style: decimal outside;
+}
+.content-format img.wp-smiley,
+.content-format img.emoji {
+  display: inline !important;
+  border: none !important;
+  box-shadow: none !important;
+  height: 1em !important;
+  width: 1em !important;
+  margin: 0 .07em !important;
+  vertical-align: -0.1em !important;
+  background: none !important;
+  padding: 0 !important;
+}
+/*
+ * Theme Struck - Harmony - Free responsive Bootstrap admin template by Themestruck.com (http://themestruck.com)
+ * Code licensed under the MIT
+ * For details, see #
+ */
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Social Button Modifications */
+.btn {
+  text-transform: none;
+}
+.btn-social > :first-child {
+  width: 42px;
+  line-height: 46px;
+}
+.btn-social {
+  padding-left: 58px;
+}
+/* Circle buttons */
+.btn-circle {
+  width: 30px;
+  height: 30px;
+  padding: 6px 0;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.428571429;
+}
+.btn-circle.btn-lg {
+  width: 50px;
+  height: 50px;
+  padding: 10px 16px;
+  border-radius: 25px;
+  font-size: 18px;
+  line-height: 1.33;
+}
+.btn-circle.btn-xl {
+  width: 70px;
+  height: 70px;
+  padding: 10px 16px;
+  border-radius: 35px;
+  font-size: 24px;
+  line-height: 1.33;
+}
+/* Chart design */
+/* Charts */
+.chart-dot-list {
+  display: block;
+  margin-top: 60px;
+  margin-left: 20px;
+}
+.chart-dot-list li {
+  margin-bottom: 4px;
+}
+.chart-dot-list li:before {
+  content: '';
+  height: 12px;
+  width: 12px;
+  margin-right: 6px;
+  display: inline-block;
+  background: #222;
+  border-radius: 50%;
+}
+.chart-dot-list li.a1:before {
+  background: #F7464A;
+}
+.chart-dot-list li.a2:before {
+  background: #46BFBD;
+}
+.chart-dot-list li.a3:before {
+  background: #FDB45C;
+}
+.chart-doughnut {
+  padding: 41px 0;
+}
+/* component */
+.page-title {
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.brand {
+  background: #3e454c;
+  position: relative;
+  z-index: 3;
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+.brand .logo {
+  box-sizing: border-box;
+  padding: 20px;
+  float: left;
+  display: block;
+  width: 200px;
+}
+@media only screen and (min-width: 992px) {
+  .brand .logo {
+    width: 250px;
+  }
+}
+.brand .logo img {
+  height: 20px;
+}
+.brand .menu-btn {
+  float: right;
+  background: #232d3b;
+  text-align: center;
+  cursor: pointer;
+  color: #fff;
+  padding: 20px 20px;
+}
+@media only screen and (min-width: 992px) {
+  .brand .menu-btn {
+    display: none;
+  }
+}
+.brand .ts-profile-nav {
+  float: right;
+  display: none;
+}
+.brand .ts-profile-nav li {
+  float: left;
+  position: relative;
+}
+.brand .ts-profile-nav li a {
+  display: block;
+  padding: 20px;
+  color: #fff;
+}
+.brand .ts-profile-nav li ul {
+  visibility: hidden;
+  opacity: 0;
+  right: 0;
+  position: absolute;
+}
+.brand .ts-profile-nav li ul li {
+  float: none;
+  width: 180px;
+}
+.brand .ts-profile-nav li ul li a {
+  padding: 10px 20px;
+  background: #222;
+}
+.brand .ts-profile-nav .ts-account .fa-angle-down {
+  float: right;
+}
+.brand .ts-profile-nav .ts-account > a {
+  width: 180px;
+  background: #2c3136;
+}
+.brand .ts-profile-nav .ts-account .ts-avatar {
+  border-radius: 50%;
+  height: 28px;
+  margin: -10px 0;
+  margin-right: 10px;
+}
+.brand .ts-profile-nav .ts-account:hover ul {
+  visibility: visible;
+  opacity: 1;
+}
+@media only screen and (min-width: 992px) {
+  .brand .ts-profile-nav {
+    display: block;
+  }
+}
+.ts-sidebar::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+.ts-sidebar::-webkit-scrollbar {
+  width: 5px;
+  background-color: transparent;
+}
+.ts-sidebar::-webkit-scrollbar-thumb {
+  background-color: #b4b4b4;
+}
+.ts-sidebar {
+  background: #3997f5;
+  max-height: 0;
+  transition: max-height 0.3s;
+  overflow: hidden;
+  position: fixed;
+  z-index: 2;
+  width: 100%;
+  bottom: 0;
+  top: 60px;
+  overflow-y: auto;
+}
+.ts-sidebar .hidden-side {
+  display: none;
+}
+.ts-sidebar .ts-sidebar-search {
+  width: 100%;
+  background: #31383a;
+  border: none;
+  padding: 10px 15px;
+  color: #fff;
+}
+@media only screen and (min-width: 992px) {
+  .ts-sidebar .ts-profile-nav {
+    display: none;
+  }
+}
+@media only screen and (min-width: 992px) {
+  .ts-sidebar {
+    max-height: 100%;
+    bottom: 0;
+  }
+}
+.ts-sidebar-menu .ts-label {
+  color: #585c64;
+  font-weight: bold;
+  padding: 8px 15px;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+.ts-sidebar-menu a {
+  display: block;
+  text-decoration: none;
+  padding: 12px 15px;
+  color: #fff;
+}
+.ts-sidebar-menu li {
+  position: relative;
+}
+.ts-sidebar-menu li i {
+  color: #585c64;
+  margin-right: 10px;
+}
+.ts-sidebar-menu li ul {
+  display: block;
+  background: rgba(255, 0, 0, 0.12);
+  background: rgba(0, 0, 0, 0.32);
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.menu-open,
+.ts-sidebar-menu .open > ul {
+  max-height: 2000px;
+}
+.ts-sidebar-menu .open > a {
+  background: rgba(51, 56, 62, 0.35);
+}
+.ts-sidebar-menu > .open > a {
+  background: #33383e;
+  border-left: 3px solid #37a6c4;
+}
+.ts-sidebar-menu .open > .more i {
+  transform: rotate(180deg);
+}
+.more i {
+  color: #fff;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+.more {
+  float: right;
+  min-width: 10%;
+  cursor: pointer;
+}
+.ts-main-content .content-wrapper {
+  padding-top: 15px;
+  margin-top: 20px;
+}
+@media only screen and (min-width: 992px) {
+  .ts-main-content .ts-sidebar {
+    width: 250px;
+    float: left;
+  }
+  .ts-main-content .content-wrapper {
+    margin-left: 250px;
+  }
+}
+/* Login page */
+.login-page {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+/* ============================================= */
+/* ==   التنسيقات النهائية لواجهة المستخدم    == */
+/* ============================================= */
+
+/* --- تحسينات عامة على الصناديق --- */
+.panel {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease-in-out;
+}
+
+.panel:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(58, 50, 50, 0.12);
+}
+
+/* --- تصميم الأيقونات داخل الصناديق --- */
+.stat-panel-icon i {
+  font-size: 80px;
+  opacity: 0.9;
+  margin: 10px;
+}
+
+/* --- تصميم جديد لصندوق "My Profile" --- */
+.panel-body.bk-primary {
+  background: linear-gradient(45deg, #6a82fb, #fc5c7d) !important;
+}
+
+
+/* --- تصميم جديد لصندوق "My Room" --- */
+.panel-body.bk-success {
+  background: linear-gradient(45deg, #29c2b4, #736efe) !important;
+}
+
+/* --- تنسيق الفوتر (الجزء السفلي) --- */
+.panel-footer {
+  background-color: #fff !important;
+  border-top: none !important;
+  font-weight: 600;
+}
+
+/* --- لجعل الصناديق بنفس الارتفاع وتوسيط المحتوى --- */
+.stat-panel {
+  min-height: 190px;/* يمكنك تعديل هذا الرقم إذا أردت */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+/* ============================================= */
+/* ==   تحسينات جديدة لصفحة تسجيل الدخول    == */
+/* ============================================= */
+
+/* --- تغيير خلفية الصفحة --- */
+body.login-page-body {
+  background: #f4f7fc;
+  font-family: 'Lato', sans-serif;
+}
+
+/* --- تصميم جديد لصندوق تسجيل الدخول --- */
+.login-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  max-width: 450px;
+  margin: 100px auto;
+  transition: all 0.3s ease-in-out;
+}
+
+.login-box:hover {
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* --- تنسيق عنوان الصندوق --- */
+.login-box h2 {
+  font-family: 'Oswald', sans-serif;
+  color: #3e454c;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* --- تصميم حقول الإدخال --- */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #dbe3e6;
+  padding: 12px 15px;
+  height: auto;
+  box-shadow: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: #37a6c4;
+  box-shadow: 0 0 8px rgba(55, 166, 196, 0.2);
+}
+
+/* --- تصميم زر تسجيل الدخول --- */
+.btn-primary {
+  background-color: #37a6c4;
+  border-color: #37a6c4;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #2c849c;
+  border-color: #2c849c;
+  transform: translateY(-2px);
+}
+
+/* --- تنسيق رابط "نسيت كلمة المرور" --- */
+.forgot-password a {
+  color: #888;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.forgot-password a:hover {
+  color: #37a6c4;
+}
+
+/* ======================================================= */
+/* ==   (تعديل) تحسينات صفحة تسجيل الدخول مع الخلفية     == */
+/* ======================================================= */
+
+/* --- تطبيق الخلفية على الحاوية الرئيسية خلف كل شيء --- */
+.login-page .ts-main-content {
+  background-image: url('../img/parul university.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  /* يجعل الخلفية ثابتة عند التمرير */
+}
+
+/* --- جعل الشريط الجانبي شبه شفاف لجمالية أفضل --- */
+.login-page .ts-sidebar {
+    /* CHANGE THIS to white (or your desired light color) */
+    background: #ffffff; 
+    /* REMOVE or comment out the backdrop filter, as it makes it darker */
+    /* backdrop-filter: blur(8px); */
+    /* -webkit-backdrop-filter: blur(8px); */
+    border-right: 1px solid #e9ecef; /* Added light border for separation */
+}
+
+/* Also, ensure the links themselves are dark */
+.login-page .ts-sidebar-menu a {
+    color: #343a40 !important; /* Dark text color for the links */
+}
+
+/* --- إعداد منطقة المحتوى لتوسيط النموذج --- */
+.login-page .content-wrapper {
+  background: transparent !important;
+  /* نجعلها شفافة لرؤية الخلفية الرئيسية */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 60px);
+  /* ارتفاع كامل الشاشة ناقص ارتفاع الهيدر */
+  padding: 20px;
+}
+
+/* --- تصميم صندوق تسجيل الدخول المحسّن (لا تغيير هنا) --- */
+.login-box-container {
+  max-width: 450px;
+  width: 100%;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.85); /* الشفافية الآن 85% */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* --- بقية التنسيقات تبقى كما هي --- */
+.login-box h2 {
+  font-family: 'Oswald', sans-serif;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.login-box .form-control {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  border: 1px solid #dbe3e6;
+  padding: 12px 15px;
+  height: auto;
+  box-shadow: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.login-box .form-control:focus {
+  background: #fff;
+  border-color: #37a6c4;
+  box-shadow: 0 0 8px rgba(55, 166, 196, 0.3);
+}
+
+.login-box .btn-primary {
+  background-color: #37a6c4;
+  border-color: #37a6c4;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+}
+
+.login-box .btn-primary:hover {
+  background-color: #2c849c;
+  border-color: #2c849c;
+  transform: translateY(-2px);
+}
+
+.login-box .forgot-password a {
+  color: #555;
+  font-size: 14px;
+  transition: color 0.3s;
+  font-weight: bold;
+}
+
+.login-box .forgot-password a:hover {
+  color: #37a6c4;
+}
+
+
+/* ======================================================= */
+/* ==   Layout Fix for Full Background Pages            == */
+/* ======================================================= */
+.full-bg-page .content-wrapper {
+  margin: 0 !important; /* إلغاء الهامش الخارجي بشكل كامل */
+  padding: 25px 30px;   /* إضافة هامش داخلي بدلاً منه */
+}
+/* ================================================================= */
+/* ==       (الإصلاح الشامل والنهائي) الواجهة المتكاملة           == */
+/* ================================================================= */
+
+/* --- 1. إصلاح ارتفاع الصفحة والخلفية (يبقى كما هو) --- */
+html,
+body {
+  height: 100%;
+}
+
+.ts-main-content {
+  min-height: 100%;
+  background-image: url("../img/dashboard.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+}
+
+/* --- 2. (تم التعديل) إصلاح هوامش منطقة المحتوى لتعمل على كل الصفحات --- */
+.ts-main-content .content-wrapper {
+  /* نزيل الهوامش العلوية والسفلية واليمينية فقط */
+  margin-top: 0 !important;
+  margin-right: 0 !important;
+  margin-bottom: 0 !important;
+  /* نترك الهامش الأيسر ليتم التحكم به من القالب الأصلي */
+
+  padding: 40px !important;
+  /* زيادة الهامش الداخلي قليلًا لجمالية أفضل */
+  background: transparent !important;
+}
+
+/* --- 3. دمج وتجميل الشريط الجانبي (يبقى كما هو) --- */
+.ts-sidebar {
+  background: rgba(25, 30, 35, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ts-sidebar-menu a {
+  transition: background 0.2s ease-in-out, padding-left 0.2s ease-in-out;
+}
+
+.ts-sidebar-menu>li>a:hover {
+  background: rgba(255, 255, 255, 0.05);
+  padding-left: 20px;
+}
+
+.ts-sidebar-menu>.open>a {
+  background: rgba(55, 166, 196, 0.5);
+  border-left: none;
+}
+
+.ts-sidebar-menu .ts-label,
+.ts-sidebar-menu li i {
+  color: #8a99a8;
+}
+
+/* --- 4. دمج وتجميل الشريط العلوي (يبقى كما هو) --- */
+.brand {
+  background: rgba(25, 30, 35, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand .logo {
+  color: #f0f0f0;
+}
+
+.brand .ts-profile-nav li ul {
+  background: transparent;
+}
+
+.brand .ts-profile-nav li ul li a {
+  background: rgba(30, 35, 40, 0.9);
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+}
+
+.brand .ts-profile-nav li ul li a:hover {
+  background: rgba(55, 166, 196, 0.7);
+  color: #fff;
+}
+
+/* --- 5. تحديد عرض أقصى لحاوية البطاقات (يبقى كما هو) --- */
+.dashboard-cards-container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* --- 6. إضافة حيوية للبطاقات (يبقى كما هو) --- */
+@keyframes cardLoadIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-card {
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  margin-bottom: 30px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  animation: cardLoadIn 0.5s ease-out forwards;
+  transition: transform 0.3s ease, box-shadow 0.4s ease;
+}
+
+.col-md-4:nth-child(1) .dashboard-card {
+  animation-delay: 0.1s;
+}
+
+.col-md-4:nth-child(2) .dashboard-card {
+  animation-delay: 0.2s;
+}
+
+.col-md-4:nth-child(3) .dashboard-card {
+  animation-delay: 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+.card-profile:hover {
+  box-shadow: 0 0 30px rgba(88, 148, 245, 0.6);
+}
+
+.card-room:hover {
+  box-shadow: 0 0 30px rgba(61, 221, 166, 0.6);
+}
+
+.card-book:hover {
+  box-shadow: 0 0 30px rgba(244, 124, 60, 0.6);
+}
+
+/* --- 7. بقية التنسيقات (تبقى كما هي) --- */
+.page-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 5px;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.page-title small {
+  display: block;
+  font-size: 1rem;
+  color: #f0f0f0;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+}
+
+/* ... (بقية تنسيقات البطاقات) ... */
+.card-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  color: #3e454c;
+  margin-top: 0;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.card-title i {
+  font-size: 1.6rem;
+  margin-right: 15px;
+  color: #ffffff;
+  width: 50px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.card-content {
+  flex-grow: 1;
+}
+
+.card-content p {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.card-footer-link {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #37a6c4;
+  text-decoration: none !important;
+  display: inline-block;
+}
+
+.card-footer-link:hover {
+  color: #2c849c;
+}
+
+.card-footer-link i {
+  margin-left: 5px;
+  transition: margin-left 0.2s;
+}
+
+.card-footer-link:hover i {
+  margin-left: 10px;
+}
+
+.card-profile .card-title i {
+  background-color: #5894f5;
+}
+
+.card-room .card-title i {
+  background-color: #3ddda6;
+}
+
+.card-book .card-title i {
+  background-color: #f47c3c;
+}
+
+/* --- 8. تجميل شريط التمرير (يبقى كما هو) --- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* ================================================================= */
+/* ==   (جديد) تنسيق صفحات المحتوى الداخلية (Content Boxes)      == */
+/* ================================================================= */
+
+.content-box {
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 35px;
+  margin-top: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* تعديل شكل العناوين والحقول داخل الصندوق الجديد */
+.content-box .form-title {
+  font-family: 'Oswald', sans-serif;
+  color: #3e454c;
+  text-shadow: none;
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.content-box .form-control {
+  border-radius: 8px;
+  border: 1px solid #dbe3e6;
+}
+
+.content-box .btn {
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+.content-box .meta-info {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 25px;
+  text-align: right;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 15px;
+}
+
+
+/* ================================================================= */
+/* ==   (إصلاح) إخفاء عناصر الموبايل من الشريط الجانبي           == */
+/* ================================================================= */
+
+@media (min-width: 992px) {
+  .ts-sidebar .ts-profile-nav {
+    display: none !important;
+  }
+}
+/* ===== New Header Styles ===== */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 25px;
+    background-color: #c2e6ff; /* Matches your header color */
+}
+
+.header-left, .header-center, .header-right {
+    flex: 1;
+}
+
+.header-left {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center; /* Aligns menu button and account text */
+}
+
+.header-center {
+    display: flex;
+    justify-content: center;
+}
+
+.header-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.header-logo {
+    height: 50px; /* Adjust the height of your logo as needed */
+    width: auto;
+}
+
+/* Minor adjustment to align the existing profile navigation */
+.ts-profile-nav {
+    margin-bottom: 0;
+}
+/* Add this new CSS rule to the end of your hostel.css file */
+
+/* 1. Target the main list item for the account dropdown */
+.ts-profile-nav li.ts-account {
+    /* Apply rounded corners to the background container */
+    border-radius: 6px; 
+}
+
+/* 2. Target the dropdown button (the 'Account' text itself) */
+.ts-profile-nav li.ts-account a {
+    /* Apply rounded corners directly to the button */
+    border-radius: 6px; 
+}
+/* Custom Styles to Lighten Navigation Bar */
+
+/* 1. Change the main sidebar background to pure white (or light gray) */
+.ts-sidebar {
+    background: #ffffff; /* White background to match the header and cards */
+    border-right: 1px solid #e9ecef; /* Optional: Add a subtle border for separation */
+}
+
+/* 2. Change the color of the links themselves to a dark color */
+.ts-sidebar ul li a {
+    color: #343a40 !important; /* Dark gray color for the text */
+}
+
+/* 3. Change the text/icon color when the mouse hovers over a link */
+.ts-sidebar ul li a:hover {
+    color: #007bff !important; /* A light blue to show interaction */
+    background-color: #f8f9fa; /* Very light gray background on hover */
+}
+
+/* 4. Change the background color and text color for the currently active link */
+.ts-sidebar ul li.open,
+.ts-sidebar ul li.active {
+    background-color: #f0f0f0; /* Light gray background for active page */
+}
+
+.ts-sidebar ul li.active a {
+    color: #007bff !important; /* Blue color for the active link text */
+    border-left: 3px solid #007bff; /* Optional: A blue bar next to the active link */
+}

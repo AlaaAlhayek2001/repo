@@ -1,0 +1,65 @@
+/* Styling for the admin-facing gate pass table */
+
+/* Main container and title */
+.content-wrapper {
+    padding: 20px;
+}
+
+h2.page-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Table styling */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th, .table td {
+    border: 1px solid #e1e1e1;
+    padding: 12px;
+    text-align: left;
+}
+
+.table thead tr {
+    background-color: #f5f5f5;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.table tbody tr:hover {
+    background-color: #eef;
+}
+
+/* Action buttons within the table */
+.table td a {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+.table td a.confirm-btn {
+    background-color: #28a745; /* Green */
+}
+
+.table td a.reject-btn {
+    background-color: #dc3545; /* Red */
+}
+
+.table td a.confirm-btn:hover {
+    background-color: #218838;
+}
+
+.table td a.reject-btn:hover {
+    background-color: #c82333;
+}
